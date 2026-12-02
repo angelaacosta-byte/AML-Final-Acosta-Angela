@@ -1,6 +1,6 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carloshachi777/AML-Course-Template/blob/main/notebooks/final_project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/angelaacosta-byte/AML-Final-Acosta-Angela/blob/main/notebooks/final_project.ipynb)
 
 ### Notebook del Proyecto Final
 
-Abrir este notebook en Colab y desarrollar aquí todo el proyecto.
-Los pasos completos están en el README principal del repositorio.
+`final_project.ipynb` contiene el pipeline completo: ingesta, preprocesamiento, entrenamiento en GPU (MLP, LSTM y CNN 1D), evaluación y exportación del modelo.
+Para ejecutarlo, sigue los pasos de la sección "Cómo reproducir" del README principal del repositorio.
