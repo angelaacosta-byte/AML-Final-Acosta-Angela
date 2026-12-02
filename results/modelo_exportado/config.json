@@ -1,0 +1,55 @@
+{
+  "modelo": "LSTM",
+  "fecha_exportacion": "2026-12-02T22:08:03",
+  "dataset": {
+    "nombre": "Online Retail II",
+    "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "licencia": "CC BY 4.0",
+    "registros_originales": 1067371,
+    "sha256_zip": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb"
+  },
+  "ventana_dias": 56,
+  "horizonte_dias": 7,
+  "n_productos": 611,
+  "variables_entrada": [
+    "(log1p(unidades) - media_log1p) / desv_log1p",
+    "unidades / unidades_promedio_dia",
+    "sin(2π·día_semana/7)",
+    "cos(2π·día_semana/7)",
+    "sin(2π·día_año/365.25)",
+    "cos(2π·día_año/365.25)"
+  ],
+  "salida": "total de unidades de los próximos 7 días de venta / unidades_promedio_dia",
+  "particion": {
+    "fin_train": "2011-06-30",
+    "fin_validation": "2011-09-30",
+    "fin_test": "2011-12-09"
+  },
+  "metricas_test": {
+    "Media móvil 28 días": {
+      "WAPE": 0.5795999765396118,
+      "MAE": 68.22039794921875,
+      "RMSE": 169.86929321289062,
+      "Sesgo": -0.0494999997317791
+    },
+    "Últimos 7 días": {
+      "WAPE": 0.6680999994277954,
+      "MAE": 78.64179992675781,
+      "RMSE": 206.47760009765625,
+      "Sesgo": -0.025100000202655792
+    },
+    "LSTM": {
+      "WAPE": 0.5328999757766724,
+      "MAE": 62.73030090332031,
+      "RMSE": 165.51809692382812,
+      "Sesgo": -0.10119999945163727
+    }
+  },
+  "versiones": {
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "python": "3.13.16"
+  },
+  "semilla": 42,
+  "gpu": true
+}

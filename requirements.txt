@@ -1,10 +1,7 @@
+# Probado en Google Colab con GPU T4 (Python 3.13, TensorFlow 2.21, Keras 3.13)
+tensorflow>=2.16
 numpy
 pandas
-scikit-learn
+pyarrow
+openpyxl
 matplotlib
-seaborn
-scipy
-jupyter
-torch
-torchvision
-tqdm
